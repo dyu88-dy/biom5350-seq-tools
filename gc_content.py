@@ -38,7 +38,9 @@ def main():
         print(__doc__)
         sys.exit(1)
     for name, seq in read_fasta(sys.argv[1]):
-        print(f"{name}\tGC = {100 * gc_content(seq):.1f}%","Length =",len(seq))
+        gc=100*gc_content(seq)
+        at=100-gc
+        print(f"{name}\tGC = {100 * gc_content(seq):.1f}%","Length =",len(seq),"AT =",round(at,1),"%")
 
 
 if __name__ == "__main__":
