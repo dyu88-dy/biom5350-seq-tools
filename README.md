@@ -1,3 +1,14 @@
 # biom5350-seq-tools
-Edited on GitHub to test git pull.
-anything, e.g. Sequence utilities for BIOM5350.
+This repository contains a python script for analyzing DNA sequence in a FASTA file.
+
+## usage
+```bash
+python gc_content.py example.fasta
+```
+## output
+the script prints GC,AT, and length of each DNA. Also calculate the average GC content.
+
+## Author
+Dian Yu
+
+Course BIOM5350
