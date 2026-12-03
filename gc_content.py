@@ -37,10 +37,19 @@ def main():
     if len(sys.argv) != 2:
         print(__doc__)
         sys.exit(1)
+        
+    total=0
+    count=0
+    
     for name, seq in read_fasta(sys.argv[1]):
         gc=100*gc_content(seq)
         at=100-gc
         print(f"{name}\tGC = {100 * gc_content(seq):.1f}%","Length =",len(seq),"AT =",round(at,1),"%")
+        total=total+gc
+        count=count+1
+    
+    average=total/count
+    print("Mean gc =",round(average,1),"%")
 
 
 if __name__ == "__main__":
